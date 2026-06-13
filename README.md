@@ -6,7 +6,7 @@ TitleChain is a Stellar-based protocol that lets businesses tokenize their unpai
 
 ---
 
-## The Problem
+## The Problem 
 
 Businesses across emerging markets complete real work — deliver goods, finish contracts, supply services — then wait 60–90 days to get paid. That waiting kills cashflow. Banks offer loans, but the process is slow, expensive, and most businesses don't qualify.
 
@@ -27,6 +27,7 @@ Client pays invoice → Smart contract auto-repays investor + yield
 ```
 
 ---
+
 
 ## Who Is It For?
 
